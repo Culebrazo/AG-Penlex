@@ -1,0 +1,18 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases & local user storage
+*.db
+storage/
+
+# Temporary scratch & test artifacts
+scratch/
+scratch_*.png
+
+# Virtual environments & IDE
+.venv/
+venv/
+.idea/
+.vscode/
